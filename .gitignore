@@ -78,3 +78,10 @@ aroliya_web.git
 config.bat
 temp_auto_push.bat
 temp_interactive_push.bat
+
+
+node_modules/
+.next/
+!.env.example
+.vercel/
+backup.sql

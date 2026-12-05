@@ -82,6 +82,8 @@ temp_interactive_push.bat
 
 node_modules/
 .next/
+.env
+.env.*
 !.env.example
 .vercel/
 backup.sql
